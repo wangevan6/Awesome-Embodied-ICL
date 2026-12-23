@@ -1,0 +1,9 @@
+{
+  "run_date": "2026-12-23",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-23.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "TouchICL", "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation", "url": "https://arxiv.org/abs/2612.37035v1", "arxiv_id": "2612.37035", "submitted": "2026-12-22", "priority": "core", "form": "multimodal", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}
