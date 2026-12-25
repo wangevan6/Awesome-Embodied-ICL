@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-10",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-10.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "BRIDGE", "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning", "url": "https://arxiv.org/abs/2612.14355v1", "arxiv_id": "2612.14355", "submitted": "2026-12-09", "priority": "core", "form": "multimodal", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "DejaWorld", "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding", "url": "https://arxiv.org/abs/2612.15199v1", "arxiv_id": "2612.15199", "submitted": "2026-12-09", "priority": "core", "form": "trajectory", "roles": ["state"], "self_built": false, "decision": "pending"},
+    {"name": "Robot Daily Exam", "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work", "url": "https://arxiv.org/abs/2612.15352v1", "arxiv_id": "2612.15352", "submitted": "2026-12-09", "priority": "boundary", "form": "text", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}

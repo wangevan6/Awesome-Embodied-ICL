@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-02",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-02.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "CueBridge-WAM", "title": "CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts", "url": "https://arxiv.org/abs/2612.01901v1", "arxiv_id": "2612.01901", "submitted": "2026-12-01", "priority": "core", "form": "visual", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "VIMC", "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors", "url": "https://arxiv.org/abs/2612.01153v1", "arxiv_id": "2612.01153", "submitted": "2026-12-01", "priority": "boundary", "form": "trajectory", "roles": ["behavior"], "self_built": false, "decision": "pending"},
+    {"name": "TouchMem", "title": "TouchMem: Improving Embodied Coding Agents with Tactile Memory", "url": "https://arxiv.org/abs/2612.01109v1", "arxiv_id": "2612.01109", "submitted": "2026-12-01", "priority": "boundary", "form": "text", "roles": ["state", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "run_date": "2026-12-22",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-22.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "MXI-RoboICL", "title": "MXI-RoboICL: Geometry-Aware Embodied In-Context Learning", "url": "https://arxiv.org/abs/2612.31854v1", "arxiv_id": "2612.31854", "submitted": "2026-12-19", "priority": "core", "form": "multimodal", "roles": ["task", "state", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "SIMON", "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots", "url": "https://arxiv.org/abs/2612.35514v1", "arxiv_id": "2612.35514", "submitted": "2026-12-21", "priority": "boundary", "form": "text", "roles": ["behavior"], "self_built": true, "decision": "pending"},
+    {"name": "PAR", "title": "An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation", "url": "https://arxiv.org/abs/2612.33305v1", "arxiv_id": "2612.33305", "submitted": "2026-12-20", "priority": "boundary", "form": "trajectory", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "EmbodiGrade", "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works", "url": "https://arxiv.org/abs/2612.34004v1", "arxiv_id": "2612.34004", "submitted": "2026-12-21", "priority": "boundary", "form": "trajectory", "roles": ["task"], "self_built": false, "decision": "pending"},
+    {"name": "ICRL task inference", "title": "What In-Context Reinforcement Learners Infer About Unseen Tasks", "url": "https://arxiv.org/abs/2612.32402v1", "arxiv_id": "2612.32402", "submitted": "2026-12-19", "priority": "boundary", "form": "trajectory", "roles": ["task"], "self_built": false, "decision": "pending"},
+    {"name": "Experience Prompting", "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models", "url": "https://arxiv.org/abs/2612.34022v1", "arxiv_id": "2612.34022", "submitted": "2026-12-21", "priority": "boundary", "form": "visual", "roles": ["state"], "self_built": false, "decision": "pending"}
+  ]
+}

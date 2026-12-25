@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-12-04",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-04.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "CARE-VLA", "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning", "url": "https://arxiv.org/abs/2612.05148v1", "arxiv_id": "2612.05148", "submitted": "2026-12-03", "priority": "boundary", "form": "multimodal", "roles": ["state", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "SnowBall", "title": "Robots Should Not Start Over", "url": "https://arxiv.org/abs/2612.05284v1", "arxiv_id": "2612.05284", "submitted": "2026-12-03", "priority": "boundary", "form": "text", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}

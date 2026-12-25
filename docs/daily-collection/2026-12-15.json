@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-15",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-15.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "Self-Shot", "title": "Self-Shot In-Context Learning for Robot-Use Agents", "url": "https://arxiv.org/abs/2612.20074v1", "arxiv_id": "2612.20074", "submitted": "2026-12-12", "priority": "core", "form": "trajectory", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "I-WAM", "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens", "url": "https://arxiv.org/abs/2612.21000v1", "arxiv_id": "2612.21000", "submitted": "2026-12-13", "priority": "core", "form": "visual", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "Emerge-ICL", "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System", "url": "https://arxiv.org/abs/2612.22199v1", "arxiv_id": "2612.22199", "submitted": "2026-12-14", "priority": "core", "form": "multimodal", "roles": ["state", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-12-09",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-09.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "RoboKata", "title": "Watching the Demo, or Ignoring It? Demonstration-Faithful In-Context Imitation for World Action Models", "url": "https://arxiv.org/abs/2612.11911v1", "arxiv_id": "2612.11911", "submitted": "2026-12-07", "priority": "core", "form": "visual", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "AdaBFM", "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience", "url": "https://arxiv.org/abs/2612.13513v1", "arxiv_id": "2612.13513", "submitted": "2026-12-08", "priority": "boundary", "form": "trajectory", "roles": ["state", "behavior"], "self_built": false, "decision": "pending"}
+  ]
+}
