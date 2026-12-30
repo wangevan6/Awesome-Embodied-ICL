@@ -1,0 +1,9 @@
+{
+  "run_date": "2026-12-30",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-30.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "RegICL", "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval", "url": "https://arxiv.org/abs/2612.46574v1", "arxiv_id": "2612.46574", "submitted": "2026-12-29", "priority": "core", "form": "multimodal", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"}
+  ]
+}
