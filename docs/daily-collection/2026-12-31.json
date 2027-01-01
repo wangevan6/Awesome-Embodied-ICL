@@ -1,0 +1,10 @@
+{
+  "run_date": "2026-12-31",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-31.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "RoboDB", "title": "RoboDB: Retrieval-Augmented Robot In-Context Learning from Internet Demonstrations", "url": "https://arxiv.org/abs/2612.48582v1", "arxiv_id": "2612.48582", "submitted": "2026-12-30", "priority": "core", "form": "trajectory", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "ICLDuo", "title": "ICLDuo: Dual-System Robotic In-Context Learning via Human-to-Robot Video Translation", "url": "https://arxiv.org/abs/2612.48670v1", "arxiv_id": "2612.48670", "submitted": "2026-12-30", "priority": "core", "form": "visual", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "run_date": "2026-12-25",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-25.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "Obs2Act", "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback", "url": "https://arxiv.org/abs/2612.40783v1", "arxiv_id": "2612.40783", "submitted": "2026-12-24", "priority": "boundary", "form": "text", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"}
+  ]
+}

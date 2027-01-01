@@ -1,0 +1,13 @@
+{
+  "run_date": "2026-12-18",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-18.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "INSIDE", "title": "Identifying Embodiment Gaps as Context for Cross-Embodiment Robotic Policy Learning", "url": "https://arxiv.org/abs/2612.24804v1", "arxiv_id": "2612.24804", "submitted": "2026-12-15", "priority": "core", "form": "trajectory", "roles": ["state", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "Lessons, Not Gradients", "title": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents", "url": "https://arxiv.org/abs/2612.27860v1", "arxiv_id": "2612.27860", "submitted": "2026-12-17", "priority": "core", "form": "multimodal", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "ST-ICL", "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation", "url": "https://arxiv.org/abs/2612.28200v1", "arxiv_id": "2612.28200", "submitted": "2026-12-17", "priority": "core", "form": "trajectory", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"},
+    {"name": "PHASE", "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation", "url": "https://arxiv.org/abs/2612.24579v1", "arxiv_id": "2612.24579", "submitted": "2026-12-15", "priority": "boundary", "form": "visual", "roles": ["state", "task"], "self_built": false, "decision": "pending"},
+    {"name": "Weight-Space ICRL", "title": "Weight-Space In-Context Reinforcement Learning", "url": "https://arxiv.org/abs/2612.24990v1", "arxiv_id": "2612.24990", "submitted": "2026-12-15", "priority": "boundary", "form": "trajectory", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"}
+  ]
+}

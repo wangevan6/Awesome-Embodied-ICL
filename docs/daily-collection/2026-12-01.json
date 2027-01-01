@@ -1,0 +1,11 @@
+{
+  "run_date": "2026-12-01",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2026-12-01.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "CaTS", "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision", "url": "https://arxiv.org/abs/2611.38632v1", "arxiv_id": "2611.38632", "submitted": "2026-11-28", "priority": "core", "form": "multimodal", "roles": ["task", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "Yuheng", "title": "Yuheng: Toward Universal Progress Modeling through In-Context Learning and Semantic Alignment", "url": "https://arxiv.org/abs/2611.38542v1", "arxiv_id": "2611.38542", "submitted": "2026-11-28", "priority": "boundary", "form": "trajectory", "roles": ["task", "state"], "self_built": false, "decision": "pending"},
+    {"name": "TabH2O", "title": "Emergent Abilities of Tabular Foundation Models: From Tables, to Text, Images, and Robotics", "url": "https://arxiv.org/abs/2611.38843v1", "arxiv_id": "2611.38843", "submitted": "2026-11-28", "priority": "boundary", "form": "trajectory", "roles": ["behavior"], "self_built": false, "decision": "pending"}
+  ]
+}
