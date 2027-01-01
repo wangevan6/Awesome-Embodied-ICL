@@ -1,0 +1,10 @@
+{
+  "run_date": "2027-01-01",
+  "timezone": "America/New_York",
+  "report": "docs/daily-collection/2027-01-01.md",
+  "note": "Machine-readable summary of the report. Forms and roles are review suggestions from abstracts, not manuscript mappings. Nothing here is part of the collection until a reviewer accepts it.",
+  "candidates": [
+    {"name": "DexTactile-Harness", "title": "DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation", "url": "https://arxiv.org/abs/2612.50100v1", "arxiv_id": "2612.50100", "submitted": "2026-12-31", "priority": "core", "form": "multimodal", "roles": ["task", "state", "behavior"], "self_built": true, "decision": "pending"},
+    {"name": "Ora", "title": "Ora: Real-Time, Long-Context Robot Intelligence", "url": "https://arxiv.org/abs/2612.49210v1", "arxiv_id": "2612.49210", "submitted": "2026-12-30", "priority": "boundary", "form": "visual", "roles": ["task", "behavior"], "self_built": false, "decision": "pending"}
+  ]
+}
